@@ -1,0 +1,16 @@
+neo4j
+qdrant-client[fastembed]
+python-dotenv
+requests
+langchain-mcp-adapters
+langchain-google-genai
+asyncio
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-openrouter
+langgraph-supervisor  
+colorama
+redis
+pymongo
